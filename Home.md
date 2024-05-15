@@ -1,0 +1,1 @@
+Welcome to the Hackathon_Corp_Solutions_Diversidade_e_Inclusao_2024_Ada_Tech wiki!
